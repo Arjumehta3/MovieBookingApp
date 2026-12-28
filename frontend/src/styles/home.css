@@ -1,0 +1,23 @@
+.discover-strip { display: flex; align-items: end; justify-content: space-between; gap: 20px; padding-top: 47px; padding-bottom: 14px; }
+.discover-strip__copy .section-kicker { color: #ae95ff; }
+.discover-strip__copy h2 { margin: 6px 0 0; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+.discover-strip__note { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 7px; color: #9692b5; font-size: .79rem; }
+.discover-strip__note svg { color: #ac8bff; }
+.genre-filter { display: flex; gap: 9px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 5px; }
+.filter-chip { min-height: 34px; padding: 0 13px; border: 1px solid var(--line); border-radius: 999px; color: #a7a3c4; background: rgba(255,255,255,.025); font-size: .76rem; font-weight: 700; cursor: pointer; transition: all .18s ease; }
+.filter-chip:hover:not(:disabled) { color: #fff; border-color: rgba(175,150,255,.45); }
+.filter-chip.is-active { color: white; border-color: rgba(158,124,255,.72); background: rgba(139,92,246,.22); box-shadow: inset 0 0 0 1px rgba(139,92,246,.12); }
+.filter-chip:disabled { opacity: .42; cursor: not-allowed; }
+.movie-section { padding-top: 33px; }
+.home-promo { display: flex; align-items: center; gap: 20px; margin-bottom: 82px; padding: 25px 28px; border: 1px solid rgba(174,150,255,.2); border-radius: 22px; background: radial-gradient(circle at 3% 50%, rgba(139,92,246,.17), transparent 35%), linear-gradient(110deg, #17163d, #151331); }
+.home-promo__icon { display: grid; place-items: center; flex: 0 0 auto; width: 52px; height: 52px; color: #dacbff; border: 1px solid rgba(180,157,255,.3); border-radius: 16px; background: rgba(139,92,246,.16); }
+.home-promo > div:nth-child(2) { flex: 1; }
+.home-promo h2 { margin: 4px 0 4px; font-size: 1.28rem; }
+.home-promo p { margin: 0; color: #9f9bbc; font-size: .84rem; }
+@media (max-width: 650px) {
+  .discover-strip { align-items: flex-start; flex-direction: column; }
+  .discover-strip__note { padding-bottom: 0; }
+  .home-promo { align-items: flex-start; flex-wrap: wrap; padding: 22px; }
+  .home-promo > div:nth-child(2) { min-width: calc(100% - 75px); }
+  .home-promo .button { width: 100%; }
+}
